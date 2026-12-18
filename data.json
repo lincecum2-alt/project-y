@@ -1,6 +1,6 @@
 {
   "version": "1.4",
-  "updated_at_jst": "2026-12-19T02:00+09:00",
+  "updated_at_jst": "2026-12-19T06:23+09:00",
   "source": "Yahoo Finance chart endpoint (unofficial)",
   "quotes": [
     {
@@ -106,33 +106,33 @@
       "symbol": "1615.T",
       "name": "NF銀行業",
       "currency": "JPY",
-      "price": 625.6,
-      "change_pct": 0.92,
+      "price": 637.1,
+      "change_pct": 1.84,
       "high_52w": 793.7,
       "low_52w": 515.0,
-      "drawdown_from_52w_high_pct": -21.18,
+      "drawdown_from_52w_high_pct": -19.73,
       "status": "ok"
     },
     {
       "symbol": "221A.T",
       "name": "日経半導体ETF",
       "currency": "JPY",
-      "price": 837.0,
-      "change_pct": 6.16,
+      "price": 834.0,
+      "change_pct": -0.36,
       "high_52w": 1713.0,
       "low_52w": 587.5,
-      "drawdown_from_52w_high_pct": -51.14,
+      "drawdown_from_52w_high_pct": -51.31,
       "status": "ok"
     },
     {
       "symbol": "RXRX",
       "name": "RXRX",
       "currency": "USD",
-      "price": 3.16,
-      "change_pct": 4.29,
+      "price": 3.25,
+      "change_pct": 7.26,
       "high_52w": 4.96,
       "low_52w": 2.45,
-      "drawdown_from_52w_high_pct": -36.29,
+      "drawdown_from_52w_high_pct": -34.48,
       "status": "ok"
     }
   ],
